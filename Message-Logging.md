@@ -6,7 +6,7 @@ QueueBuilder.Create("JungleQueue_Testing", RegionEndpoint.USEast1)
 .WithSimpleObjectBuilder()
 .UsingJsonSerialization()
 .EnableMessageLogging()
-.SetSqsPollWaitTime(14)
+.WithMaxSimultaneousMessages(14)
 .UsingEventHandlersFromEntryAssembly()
 .SetNumberOfPollingInstances(1)
 .CreateStartableQueue();
