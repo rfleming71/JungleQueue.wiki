@@ -18,6 +18,6 @@ void TestTheThing()
 }
 ```
 The above does the following:
-# Confirms that a single message of type Message1 with property ID set to 12 and Value set to "Thing" was sent
-# Confirms that a message of type Message1 with property ID set to 13 was not sent
-# Confirms that a message of type Message2 was not sent
+1. Confirms that a single message of type Message1 with property ID set to 12 and Value set to "Thing" was sent
+2. Confirms that a message of type Message1 with property ID set to 13 was not sent
+3. Confirms that a message of type Message2 was not sent
