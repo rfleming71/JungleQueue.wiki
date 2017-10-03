@@ -29,14 +29,14 @@ Collection of message handlers organized by the message type. These types will b
 Collection of fault handlers organized by the message type. These handlers are called when a message is moved into the error queue.  
 **Default: Empty**
 
-## MessageLogger
+### MessageLogger
 Object called whenever a message is sent or received from the queue.  
 **Default: NoopMessageLogger**
 
-## ObjectBuilder
+### ObjectBuilder
 Builder called to create the message handlers when a message is received.  
 **No default**
 
-## MessageSerializer
+### MessageSerializer
 Object that serializes and deserializes messages being sent and received from the bus.   
 **No default**
