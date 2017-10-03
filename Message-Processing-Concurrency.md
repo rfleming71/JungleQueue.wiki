@@ -14,7 +14,7 @@ Both message arrive at the same time, the handler flow may look like the followi
 
 ## Configuration Example
 The following creates a bus that can process up to 5 messages in parallel.
-```
+```C#
 QueueBuilder.Create("JungleQueue_Testing", RegionEndpoint.USEast1)
     .WithSimpleObjectBuilder()
     .UsingJsonSerialization()
