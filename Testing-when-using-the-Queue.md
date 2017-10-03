@@ -6,7 +6,7 @@ VerifySent(exp, X) - Verifies that a message that matches the given expression h
 VerifyNotSent(exp) - Verifies that a message that matches the given expression has not been sent
 
 ## Examples
-```
+```C#
 void TestTheThing()
 {
     TestQueue queue = new TestQueue();
